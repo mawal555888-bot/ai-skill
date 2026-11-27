@@ -1,0 +1,6 @@
+{
+  "name": "TalentBridge Fellows",
+  "description": "Skills-first matching, structured mentorship, and paid returnships connecting displaced skilled talent with local experience and global industry networks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
